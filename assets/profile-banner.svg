@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc" width="1200" height="400">
+  <title id="title">nxn7gmcgmt-byte — Build, test, repeat.</title>
+  <desc id="desc">Original dark violet and teal developer banner. A geometric cube floats in an orbital grid, with the words Build, test, repeat.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f1a"/>
+      <stop offset=".48" stop-color="#111329"/>
+      <stop offset="1" stop-color="#081b23"/>
+    </linearGradient>
+    <radialGradient id="violet" cx="0.3" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#6238b8" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#6238b8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="teal" cx="0.8" cy="0.66" r=".45">
+      <stop offset="0" stop-color="#10b7a8" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#10b7a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset=".55" stop-color="#8067d9"/>
+      <stop offset="1" stop-color="#35d6c4"/>
+    </linearGradient>
+    <linearGradient id="facetA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#6351b4"/>
+    </linearGradient>
+    <linearGradient id="facetB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#514aa3"/>
+      <stop offset="1" stop-color="#1b2251"/>
+    </linearGradient>
+    <linearGradient id="facetC" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#174e58"/>
+      <stop offset="1" stop-color="#51e5cc"/>
+    </linearGradient>
+    <pattern id="microGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#b9baf2" stroke-opacity=".07" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#b9baf2" fill-opacity=".16"/>
+    </pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="1198" height="398" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1200" height="400" fill="url(#background)"/>
+    <rect width="1200" height="400" fill="url(#violet)"/>
+    <rect width="1200" height="400" fill="url(#teal)"/>
+    <rect x="676" width="524" height="400" fill="url(#microGrid)"/>
+    <!-- quiet terminal traces, intentionally original -->
+    <g fill="none" stroke="#687a9a" stroke-width="1.25" opacity=".35">
+      <path d="M0 327h43l24-24h179l17 17h410M0 44h344l19 19h259"/>
+      <path d="M700 0v34l35 35h125M1200 316H1072l-32-32H985"/>
+      <path d="M1200 68h-64l-22 22h-71M677 400v-30l35-35h55"/>
+    </g>
+    <g fill="#a78bfa">
+      <circle cx="246" cy="303" r="3"/><circle cx="344" cy="44" r="3"/>
+      <circle cx="735" cy="69" r="3"/><circle cx="1114" cy="90" r="3"/>
+    </g>
+    <g fill="#43d6c4"><circle cx="67" cy="303" r="3"/><circle cx="1040" cy="284" r="3"/><circle cx="712" cy="335" r="3"/></g>
+    <path d="M56 81h50" stroke="#8d73e5" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="121" cy="81" r="4" fill="#43e2c7"/>
+    <text x="140" y="88" fill="#c3c4df" font-size="21" font-weight="600" font-family="DejaVu Sans Mono, ui-monospace, monospace" letter-spacing="1.4">nxn7gmcgmt-byte</text>
+    <text x="52" y="168" fill="#f3f2ff" font-family="DejaVu Sans, ui-sans-serif, sans-serif" font-weight="800" font-size="75" letter-spacing="-3">BUILD.</text>
+    <text x="52" y="245" fill="#b8a4ff" font-family="DejaVu Sans, ui-sans-serif, sans-serif" font-weight="800" font-size="75" letter-spacing="-3">TEST.</text>
+    <text x="300" y="245" fill="#70f0d5" font-family="DejaVu Sans, ui-sans-serif, sans-serif" font-weight="800" font-size="75" letter-spacing="-3">REPEAT.</text>
+    <text x="56" y="287" fill="#c5c9df" font-family="DejaVu Sans, ui-sans-serif, sans-serif" font-size="21" letter-spacing=".5">TOOLS / INTERACTIVE SYSTEMS / GAME DEV</text>
+    <g aria-hidden="true">
+      <!-- orbital console: rings and mapped axis grid -->
+      <circle cx="951" cy="199" r="160" fill="#0e1425" fill-opacity=".42" stroke="#50617b" stroke-opacity=".38" stroke-width="1"/>
+      <circle cx="951" cy="199" r="142" fill="none" stroke="#6558a6" stroke-opacity=".4" stroke-width="1.1" stroke-dasharray="2 7"/>
+      <ellipse cx="951" cy="201" rx="174" ry="72" transform="rotate(-27 951 201)" fill="none" stroke="#8675cc" stroke-opacity=".73" stroke-width="1.5"/>
+      <ellipse cx="951" cy="201" rx="171" ry="71" transform="rotate(33 951 201)" fill="none" stroke="#56d9c6" stroke-opacity=".58" stroke-width="1.5"/>
+      <path d="M951 38V362M790 199h322" stroke="#62668e" stroke-opacity=".35" stroke-dasharray="5 8"/>
+      <path d="M951 39 A161 161 0 0 1 1090 280" fill="none" stroke="#8e7de8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="82 425"/>
+      <path d="M951 359 A160 160 0 0 1 811 120" fill="none" stroke="#49dfc8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="73 425"/>
+      <!-- three planar faces of an original isometric cube -->
+      <g stroke="url(#edge)" stroke-width="2.7" stroke-linejoin="round">
+        <path d="M951 101l87 50-87 50-87-50z" fill="url(#facetA)"/>
+        <path d="M864 151l87 50v101l-87-50z" fill="url(#facetB)"/>
+        <path d="M951 201l87-50v101l-87 50z" fill="url(#facetC)"/>
+      </g>
+      <g fill="none" stroke="#e6ecff" stroke-opacity=".38" stroke-width="1.4" stroke-linejoin="round">
+        <path d="M907 126l87 50-87 50-43-25M995 126l-87 50v100M951 252l87-50"/>
+      </g>
+      <path d="M906 187l-16 10v35l16 28M927 198l-15 10v32l15 28" fill="none" stroke="#cbbaff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M974 236l14 5 25-32" fill="none" stroke="#e2fff7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="1089" cy="117" r="6" fill="#a78bfa" stroke="#d3c5ff" stroke-width="2"/>
+      <circle cx="799" cy="154" r="5" fill="#65efce" stroke="#d0fff5" stroke-width="2"/>
+      <circle cx="1066" cy="298" r="4" fill="#65efce"/>
+      <circle cx="836" cy="294" r="3" fill="#aa91ff"/>
+      <path d="M1102 38h34v34M801 362h-34v-34" fill="none" stroke="#a9a1dc" stroke-opacity=".7" stroke-width="2"/>
+    </g>
+    <rect x="56" y="349" width="148" height="4" rx="2" fill="#2e3752"/>
+    <rect x="56" y="349" width="70" height="4" rx="2" fill="#9778ef"/>
+    <rect x="135" y="349" width="69" height="4" rx="2" fill="#44d8c3"/>
+    <text x="220" y="356" fill="#9ea9c7" font-family="DejaVu Sans Mono, ui-monospace, monospace" font-size="16" letter-spacing="2">BUILD NOTES / 001</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="398" rx="24" fill="none" stroke="url(#edge)" stroke-opacity=".62" stroke-width="1.6"/>
+</svg>
